@@ -79,7 +79,7 @@ The full list of public work is available on my [GitHub repositories page](https
 
 | Metric | Achievement |
 |:--|--:|
-| Problems solved | **420+** |
+| Problems solved | **650+** |
 | CodeChef | **2★** |
 | CodeChef Starters 216 | **Global Rank 364** |
 | Codeforces max rating | **948** |
