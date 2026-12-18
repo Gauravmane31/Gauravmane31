@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="445" viewBox="0 0 1000 445" role="img" aria-label="Terminal profile for Gaurav Mane, a CSE student building C++ systems, full-stack applications and applied AI projects">
+<title>Gaurav Mane — developer profile terminal</title>
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+</defs>
+<style>
+ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+ .muted{fill:#64748b}.key{fill:#67e8f9}.value{fill:#e2e8f0}.accent{fill:#a5b4fc}.small{font-size:14px}.main{font-size:17px}
+ .blink{animation:blink 1s steps(2,start) infinite}@keyframes blink{to{visibility:hidden}}
+ @media(prefers-reduced-motion:reduce){.blink{animation:none}}
+</style>
+<rect x="1" y="1" width="998" height="443" rx="16" fill="url(#panel)" stroke="#334155" stroke-width="2"/>
+<path d="M1 52 H999" stroke="#334155"/>
+<circle cx="28" cy="27" r="6" fill="#fb7185"/><circle cx="50" cy="27" r="6" fill="#fbbf24"/><circle cx="72" cy="27" r="6" fill="#34d399"/>
+<text x="500" y="32" text-anchor="middle" font-size="13" fill="#94a3b8">gaurav@wce: ~/profile</text>
+<text x="38" y="91" class="main key">$ whoami</text>
+<text x="38" y="119" class="main value">Gaurav Mane</text>
+<text x="38" y="160" class="main key">$ education --current</text>
+<text x="38" y="188" class="main value">B.Tech · Computer Science &amp; Engineering</text>
+<text x="38" y="214" class="small muted">Walchand College of Engineering, Sangli</text>
+<text x="38" y="255" class="main key">$ focus --now</text>
+<text x="38" y="283" class="main value">C++20 systems  /  backend APIs  /  AI &amp; machine learning</text>
+<text x="38" y="324" class="main key">$ recent_work --list</text>
+<text x="38" y="352" class="main accent">ForgeSim · AI Resume Screening · Cricketer Identifier · Python Chatbot</text>
+<text x="38" y="393" class="main key">$ engineering_principle</text>
+<text x="38" y="420" class="main value">Measure performance. Test behavior. Build useful software.<tspan class="blink" fill="#67e8f9"> ▍</tspan></text>
+</svg>

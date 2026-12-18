@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Cricketer Name Identifier: Recognizes supported cricketers and handles unknown identities with a CPU inference pipeline.">
+<title>Cricketer Name Identifier — Recognizes supported cricketers and handles unknown identities with a CPU inference pipeline.</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111827"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#334155"/></pattern></defs>
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="230" rx="16" fill="url(#bg)"/><rect width="1200" height="230" rx="16" fill="url(#dots)" opacity=".55"/>
+<rect x="42" y="44" width="4" height="143" rx="2" fill="url(#acc)"/>
+<text x="70" y="61" class="mono" font-size="13" letter-spacing="2" fill="#a78bfa">COMPUTER VISION  /  FACENET  /  SVM</text>
+<text x="70" y="112" font-size="36" font-weight="700" fill="#f1f5f9">Cricketer Name Identifier</text>
+<text x="70" y="151" font-size="18" fill="#cbd5e1">Recognizes supported cricketers and handles unknown identities with a CPU inference pipeline.</text>
+<text x="70" y="188" class="mono" font-size="14" fill="#94a3b8">FACE EMBEDDINGS  ·  CLASSIFICATION  ·  BATCH INFERENCE</text>
+<g transform="translate(865 25)">
+ <circle cx="108" cy="83" r="58" fill="#111827" stroke="#a78bfa" stroke-width="2"/>
+ <path d="M69 143 Q108 103 147 143 L164 181 H52 Z" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/>
+ <path d="M85 82 Q108 100 131 82" stroke="#c4b5fd" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="89" cy="66" r="4" fill="#e2e8f0"/><circle cx="127" cy="66" r="4" fill="#e2e8f0"/>
+ <path d="M202 42 H280 M202 70 H318 M202 98 H295 M202 126 H326 M202 154 H280" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="202" cy="42" r="5" fill="#67e8f9"/><circle cx="202" cy="70" r="5" fill="#a78bfa"/><circle cx="202" cy="98" r="5" fill="#67e8f9"/>
+</g>
+<rect x="1" y="1" width="1198" height="228" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+</svg>

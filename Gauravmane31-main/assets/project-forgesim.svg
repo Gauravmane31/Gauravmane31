@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="ForgeSim: A parallel simulation engine built around synchronization and dependency management.">
+<title>ForgeSim — A parallel simulation engine built around synchronization and dependency management.</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111827"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#334155"/></pattern></defs>
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="230" rx="16" fill="url(#bg)"/><rect width="1200" height="230" rx="16" fill="url(#dots)" opacity=".55"/>
+<rect x="42" y="44" width="4" height="143" rx="2" fill="url(#acc)"/>
+<text x="70" y="61" class="mono" font-size="13" letter-spacing="2" fill="#67e8f9">C++20  /  SYSTEMS  /  PARALLEL EXECUTION</text>
+<text x="70" y="112" font-size="36" font-weight="700" fill="#f1f5f9">ForgeSim</text>
+<text x="70" y="151" font-size="18" fill="#cbd5e1">A parallel simulation engine built around synchronization and dependency management.</text>
+<text x="70" y="188" class="mono" font-size="14" fill="#94a3b8">6.55× SPEEDUP  ·  1,000-NODE WORKLOAD  ·  PERFORMANCE-FOCUSED C++</text>
+<g transform="translate(820 34)" fill="none" stroke="#67e8f9" stroke-width="2" opacity=".78">
+ <path d="M48 35 L130 76 L212 35 M48 35 L48 128 L130 169 L212 128 L212 35 M130 76 L130 169 M48 128 L130 76 L212 128" stroke-opacity=".55"/>
+ <circle cx="48" cy="35" r="12" fill="#0b1220"/><circle cx="130" cy="76" r="12" fill="#0b1220"/><circle cx="212" cy="35" r="12" fill="#0b1220"/><circle cx="48" cy="128" r="12" fill="#0b1220"/><circle cx="130" cy="169" r="12" fill="#0b1220"/><circle cx="212" cy="128" r="12" fill="#0b1220"/>
+ <path d="M258 48 H322 M258 76 H300 M258 104 H338 M258 132 H310" stroke="#a78bfa" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+</g>
+<rect x="1" y="1" width="1198" height="228" rx="16" fill="none" stroke="#334155" stroke-width="2"/>
+</svg>
